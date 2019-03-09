@@ -169,7 +169,7 @@ $.get(
         }
     }
 ).then(function(response){
-    console.log("Long response executed", response);
+    console.log("Long response executed");
 }, function(xhr){
     console.log("Error", xhr);
 });
