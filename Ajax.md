@@ -29,3 +29,21 @@ You must define options for `$.ajax` method:
 - **onloadend**
 - **onabort**
 
+### Aliases
+All aliases methods have the next signature:
+```
+$.[post|get|put|patch|delete|json](url, data, options)
+```
+
+### Examples
+#### Simple get
+```
+$.get("http://website.com").then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
