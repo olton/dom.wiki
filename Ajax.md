@@ -10,7 +10,7 @@ With this method, you can send a request to the server and get a response from i
 $.ajax({options})
 ```
 ### Return value
-Method `$.ajax` return a `Promise`. You must use `then` method of the `Promise` for obtaining result.
+Method `$.ajax` return a `Promise`. You can use `then` method of the `Promise` or events options for obtaining result.
 ```
 $.ajax({...}).then(resolve, reject)
 ```
