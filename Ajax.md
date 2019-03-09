@@ -23,6 +23,15 @@ $.ajax({
     function(xhr){...} // error
 )
 ```
+```
+$.ajax({
+    method: "GET",
+    url: "http://website.com",
+    onload: function(e, xhr){
+        console.log(xhr.response);
+    }
+})
+```
 
 ### Options
 You must define options for `$.ajax` method:
