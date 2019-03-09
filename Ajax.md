@@ -47,3 +47,45 @@ $.get("http://website.com").then(
     }
 )
 ```
+#### Get JSON
+```
+$.json("http://website.com").then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
+#### Post data
+```
+$.post("http://website.com", {
+  id: user_id,
+  name: user_name
+}).then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
+#### Post form
+```
+<form action="javascript:" id="form1">
+    <input type="text" name="user_name">
+</form>
+```
+```
+$.post("http://website.com", document.getElementById("form1")).then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
+
