@@ -102,4 +102,16 @@ $.post("http://website.com", document.getElementById("user_files")).then(
     }
 )
 ```
+#### Post array
+```
+var myArray = ["Ben", "Abbot", "23"]
+$.post("http://website.com", JSON.stringify(myArray)).then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
 
