@@ -36,6 +36,24 @@ $.[post|get|put|patch|delete|json](url, data, options)
 ```
 
 ### Examples
+#### Simple get with ajax
+```
+$.ajax({
+    url: "http://website.com",
+    method: "GET",
+    data: {
+        id: user_id,
+        name: user_name
+    }
+}).then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
 #### Simple get
 ```
 $.get("http://website.com").then(
