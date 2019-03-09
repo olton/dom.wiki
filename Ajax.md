@@ -9,6 +9,21 @@ With this method, you can send a request to the server and get a response from i
 ```
 $.ajax(options)
 ```
+### Return value
+Method `$.ajax` return a `Promise`. You must use `then` method of the `Promise` for obtaining result.
+```
+$.ajax({...}).then(resolve, reject)
+```
+```
+$.ajax({
+    method: "GET",
+    url: "http://website.com"
+}).then(
+    function(response){...}, // success
+    function(xhr){...} // error
+)
+```
+
 ### Options
 You must define options for `$.ajax` method:
 #### Request option
