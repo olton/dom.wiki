@@ -1,1 +1,30 @@
 # Ajax in M4Q
+
+'M4Q' contains a method for using `ajax` requests via `XMLHttpRequest`. Method return a `Promise`.
+With this method, you can send a request to the server and get a response from it. You can send to the server next data types: `form`, `input[type=file]`, `json` and `string`.
+
+`M4Q` also contains short aliases for `$.ajax`: `$.post`, `$.get`, `$.put`, `$.patch`, `$.delete` and `$.json`.
+
+### Method signature
+```
+$.ajax(options)
+```
+### Options
+You must define options for `$.ajax` method:
+#### Request option
+- url (required or can be defined as `action in a `form`)
+- method (default `GET`)
+- async (default `true`)
+- data (default `null`)
+- timeout (default `null`)
+- withCredentials (default `false`)
+- headers
+#### Events options
+- onload
+- onstate
+- onerror
+- ontimeout
+- onprogress
+- onloadstart
+- onloadend
+- onabort
