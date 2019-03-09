@@ -88,4 +88,18 @@ $.post("http://website.com", document.getElementById("form1")).then(
     }
 )
 ```
+#### Post input[type=file] element without a form
+```
+<input type="file" name="user_files" id="user_files">
+```
+```
+$.post("http://website.com", document.getElementById("user_files")).then(
+    function(response){
+        console.log(response);
+    },
+    funcrion(xhr){
+        console.log(xhr.status, xhr.statusText);
+    }
+)
+```
 
