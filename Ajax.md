@@ -148,4 +148,31 @@ $.post("http://website.com", JSON.stringify(myArray)).then(
     }
 )
 ```
+#### Using events in options
+```
+var max_size_in_bytes = 104267776;
+$.get(
+    "long_archive_file.zip",
+    null, {
+        onprogress: function(e, x){
+            console.log(e.loaded + " bytes transferred\n");
+            if (e.loaded > max_size_in_bytes) {
+                    x.abort();
+                    console.log("Aborted");
+            }
+        },
+        onstate: function(e, x){
+            console.log(x.readyState);
+        },
+        onabort: function(e, x){
+            console.log("Request aborted");
+        }
+    }
+).then(function(response){
+    console.log("Long response executed", response);
+}, function(xhr){
+    console.log("Error", xhr);
+});
+```
+
 
