@@ -12,19 +12,20 @@ $.ajax(options)
 ### Options
 You must define options for `$.ajax` method:
 #### Request option
-- url (required or can be defined as `action in a `form`)
-- method (default `GET`)
-- async (default `true`)
-- data (default `null`)
-- timeout (default `null`)
-- withCredentials (default `false`)
-- headers
+- **url**(required or can be defined as `action in a `form`)
+- **method** (default `GET`)
+- **async** (default `true`)
+- **data** (default `null`)
+- **timeout** (default `null`)
+- **withCredentials** (default `false`)
+- **headers**
 #### Events options
-- onload
-- onstate
-- onerror
-- ontimeout
-- onprogress
-- onloadstart
-- onloadend
-- onabort
+- **onload**
+- **onstate**
+- **onerror**
+- **ontimeout**
+- **onprogress**
+- **onloadstart**
+- **onloadend**
+- **onabort**
+
