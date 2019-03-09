@@ -12,7 +12,7 @@ $.ajax(options)
 ### Options
 You must define options for `$.ajax` method:
 #### Request option
-- **url**(required or can be defined as `action in a `form`)
+- **url** (required or can be defined as `action` in the `form`)
 - **method** (default `GET`)
 - **async** (default `true`)
 - **data** (default `null`)
