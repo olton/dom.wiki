@@ -1,10 +1,10 @@
-Welcome to the m4q wiki!
+# Welcome to the m4q wiki!
 
 The m4q is a small library for DOM manipulation. 
 This helper designed for [Metro 4](https://metroui.org.ua) project to replace jQuery.
 m4q is not a complete jQuery equivalent and there are differences.
 
-### Features (already implemented) 
+### Features
 
 #### Population
 - `m4q` - main
