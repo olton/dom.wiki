@@ -108,12 +108,12 @@ $.post("http://website.com", {
 ```
 #### Post form
 ```
-<form action="javascript:" id="form1">
+<form action="http://website.com" method="post" id="form1">
     <input type="text" name="user_name">
 </form>
 ```
 ```
-$.post("http://website.com", document.getElementById("form1")).then(
+$.post(null, document.getElementById("form1")).then(
     function(response){
         console.log(response);
     },
