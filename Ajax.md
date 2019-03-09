@@ -19,6 +19,7 @@ You must define options for `$.ajax` method:
 - **timeout** (default `null`)
 - **withCredentials** (default `false`)
 - **headers**
+- **returnValue** (must be `xhr` or `response` (default))
 #### Events options
 - **onload**
 - **onstate**
