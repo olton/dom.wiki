@@ -19,8 +19,7 @@ Created elements returns as `m4q` object. To get `HTMLElement` you must request 
 #### Create element by tag name
 You can create an element by `tag name`. 
 The created element will **not append** into `DOM`. 
-You must insert element into `DOM` with one of `m4q` manipulation function or on of special `DOM` functions. 
-Created element returns as `m4q` object. 
+You must insert element into `DOM` with one of `m4q` manipulation function or one of special `DOM` functions. 
 ```
 var div = $("<div>");
 div.appendTo($("body"));
@@ -40,8 +39,6 @@ console.log(div.parent()[0].tagName);
 
 #### Create element with attributes
 You can create element with required attributes. To add attributes to created element, define these in second constructor parameter.
-The created element will **not append** into `DOM`. 
-You must insert element into `DOM` with one of `m4q` manipulation function or on of special `DOM` functions. 
 ```
 var div = $("<div>", {
     id: "elementId"
@@ -55,5 +52,47 @@ You can create element(s) from `html`. Parameter for constructor must be a valid
 var div = $("<div><p>Lorem ipsum</p></div>");
 var div = $("<div><p>Lorem ipsum</p></div>", $("body"));
 var div = $("<div><p>Lorem ipsum 1</p></div><div><p>Lorem ipsum 2</p></div>", $("body"));
+```
+
+## Selecting elements
+You can selecting elements by: `tag name`, `class name`, `element id` and any valid `css` selectors.
+
+#### Select elements by tag name
+```
+var div = $("div");
+var p = $("div > p");
+var a = $("ul a");
+```
+
+#### Select elements by class name
+```
+var el = $(".my-class"); 
+var el = $(".class-parent .class-child"); 
+var el = $(".class.subclass"); 
+```
+
+#### Select elements by element id
+```
+var div = $("#element_id");
+```
+
+## M4Q object as constructor argument
+If you specify `m4q` object as constructor argument, `M4Q` return `new` object with `same` elements.
+
+## jQuery object as constructor argument
+If you specify `jQuery` object as constructor argument, `M4Q` imports elements from jQuery object and return `new` m4q object with `same` elements.
+
+## Creating document.ready function
+You can specify `function` as constructor argument and receive `document.ready` function
+```
+$(function(){
+    ...
+});
+```
+equals to
+```
+document.addEventListener('DOMContentLoaded', function(){
+    ...
+});
 ```
 
