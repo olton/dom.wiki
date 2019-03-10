@@ -169,12 +169,12 @@ To relinquish m4q's control of the `$` and `$M` variables, you can use method `m
 
 #### Ajax
 - `$.ajax({...})`
-- `$.get(url, data, dataType, headers)` - alias for `$.ajax` for `GET` method
-- `$.post(url, data, dataType, headers)` - alias for `$.ajax` for `POST` method
-- `$.put(url, data, dataType, headers)` - alias for `$.ajax` for `PUT` method
-- `$.patch(url, data, dataType, headers)` - alias for `$.ajax` for `PATCH` method
-- `$.delete(url, data, dataType, headers)` - alias for `$.ajax` for `DELETE` method
-- `$.json(url, data, dataType, headers)` - alias for `$.ajax` for `getJSON` method
+- `$.get(url, data, options)` - alias for `$.ajax` for `GET` method
+- `$.post(url, data, options)` - alias for `$.ajax` for `POST` method
+- `$.put(url, data, options)` - alias for `$.ajax` for `PUT` method
+- `$.patch(url, data, options)` - alias for `$.ajax` for `PATCH` method
+- `$.delete(url, data, options)` - alias for `$.ajax` for `DELETE` method
+- `$.json(url, data, options)` - alias for `$.ajax` for `getJSON` method
 
 #### Data
 - `$.hasData(el)`
